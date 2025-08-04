@@ -1,0 +1,109 @@
+{
+  "name": "John Smith",
+  "headline": "Senior Software Engineer at TechCorp | Full-Stack Developer | React & Node.js Expert",
+  "location": "San Francisco, California, United States",
+  "summary": "Experienced software engineer with 8+ years of expertise in full-stack development. Passionate about building scalable web applications using modern technologies like React, Node.js, and cloud platforms. Led multiple high-impact projects and mentored junior developers. Strong background in agile methodologies and DevOps practices.",
+  "profile_picture_url": "https://media.licdn.com/dms/image/example-profile-pic.jpg",
+  "profile_url": "https://www.linkedin.com/in/johnsmith",
+  "connections_count": 500,
+  "follower_count": 1250,
+  "experience": [
+    {
+      "company_name": "TechCorp",
+      "job_title": "Senior Software Engineer",
+      "employment_type": "Full-time",
+      "start_date": "2021-03-01",
+      "end_date": null,
+      "description": "Lead full-stack development of customer-facing applications serving 1M+ users. Architect scalable solutions using React, Node.js, PostgreSQL, and AWS. Mentor 3 junior developers and conduct code reviews.",
+      "location": "San Francisco, California",
+      "duration": "2 years 10 months"
+    },
+    {
+      "company_name": "StartupXYZ",
+      "job_title": "Software Engineer",
+      "employment_type": "Full-time", 
+      "start_date": "2019-06-01",
+      "end_date": "2021-02-28",
+      "description": "Developed microservices architecture for e-commerce platform. Implemented CI/CD pipelines and improved deployment efficiency by 60%. Built real-time features using WebSocket and Redis.",
+      "location": "Palo Alto, California",
+      "duration": "1 year 9 months"
+    },
+    {
+      "company_name": "Web Solutions Inc",
+      "job_title": "Junior Software Developer",
+      "employment_type": "Full-time",
+      "start_date": "2016-08-01", 
+      "end_date": "2019-05-31",
+      "description": "Built responsive web applications using HTML, CSS, JavaScript, and PHP. Collaborated with design team to implement pixel-perfect UI components. Maintained legacy codebase and fixed critical bugs.",
+      "location": "San Jose, California",
+      "duration": "2 years 10 months"
+    }
+  ],
+  "education": [
+    {
+      "school_name": "University of California, Berkeley",
+      "degree": "Bachelor of Science",
+      "field_of_study": "Computer Science",
+      "start_date": "2012-08-01",
+      "end_date": "2016-05-31",
+      "description": "Relevant Coursework: Data Structures, Algorithms, Database Systems, Software Engineering, Computer Networks",
+      "grade": "3.7 GPA"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "JavaScript",
+      "endorsement_count": 45
+    },
+    {
+      "skill_name": "React",
+      "endorsement_count": 38
+    },
+    {
+      "skill_name": "Node.js", 
+      "endorsement_count": 32
+    },
+    {
+      "skill_name": "Python",
+      "endorsement_count": 28
+    },
+    {
+      "skill_name": "AWS",
+      "endorsement_count": 25
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "endorsement_count": 22
+    },
+    {
+      "skill_name": "Docker",
+      "endorsement_count": 18
+    },
+    {
+      "skill_name": "Git",
+      "endorsement_count": 35
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Solutions Architect - Associate",
+      "issuing_organization": "Amazon Web Services (AWS)",
+      "issue_date": "2022-06-15",
+      "expiration_date": "2025-06-15",
+      "credential_id": "AWS-SAA-123456789",
+      "credential_url": "https://aws.amazon.com/verification"
+    },
+    {
+      "name": "Professional Scrum Master I",
+      "issuing_organization": "Scrum.org",
+      "issue_date": "2021-09-20",
+      "expiration_date": null,
+      "credential_id": "PSM-987654321",
+      "credential_url": "https://scrum.org/certificates"
+    }
+  ],
+  "email": null,
+  "phone": null,
+  "scraped_at": "2025-01-01T12:00:00Z",
+  "scraper_version": "1.0.0"
+}
